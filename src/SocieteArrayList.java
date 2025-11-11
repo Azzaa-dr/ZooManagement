@@ -1,4 +1,5 @@
-package tn.esprit.gestionemploye;
+
+import IGestion.IGestion;
 
 import java.util.ArrayList;
 import java.util.Collections;

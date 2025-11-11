@@ -1,4 +1,4 @@
-package tn.esprit.gestionemploye;
+package IGestion;
 
 public interface IGestion<T> {
     public void ajouterEmploye(T t);
